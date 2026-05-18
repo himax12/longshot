@@ -191,3 +191,13 @@ trading_bot/
 - No automatic retry on ambiguous failures
 - No local order persistence (Binance is source of truth)
 - Testnet only (not production)
+
+---
+
+## Assumptions
+
+1. User has Python 3.10+ installed
+2. User understands testnet ≠ mainnet (real money risk)
+3. API keys are kept secure and never committed to git
+4. User will verify order status for ambiguous timeout cases
+5. Testnet has sufficient balance for order testing
